@@ -1,5 +1,5 @@
 class UsersController < ApplicationController
   def index
-    @users = "You've done it!"
+    @messages = "You've done it!"
   end
 end
